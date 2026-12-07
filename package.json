@@ -1,0 +1,23 @@
+{
+  "name": "claude-wrapped",
+  "version": "2.0.0",
+  "description": "Spotify Wrapped style story and MP4 video of your year with Claude Code, Codex and Antigravity",
+  "private": true,
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/siudajakub/claude-wrapped"
+  },
+  "contributors": [
+    "Nate Herk (https://github.com/nateherkai)",
+    "Jakub Siuda (https://github.com/siudajakub)"
+  ],
+  "type": "module",
+  "scripts": {
+    "wrapped": "node scripts/wrapped.mjs",
+    "video": "node scripts/video.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.65.2"
+  }
+}

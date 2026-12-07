@@ -2,18 +2,24 @@
 
 export const GAP_CAP_MS = 10 * 60 * 1000; // idle gaps longer than this do not count as active time
 
-// Use-case "genres", scored from the first prompts of each session or chat.
+// Use-case "genres", scored from the first prompts of each session. Words ending in * match as stems.
+const cat = (name, words) => [name, new RegExp('(?<![\\p{L}\\p{N}])(' + words.split(/\s+/).filter(Boolean)
+  .map(w => w.replace(/[.+?^${}()|[\]\\]/g, '\\$&').replace(/\*$/, '\\p{L}*').replace(/_/g, ' ')).join('|') + ')(?![\\p{L}\\p{N}])', 'gu')];
 export const CATEGORIES = [
-  ['Building apps & sites', /\b(build|app|website|site|landing page|component|frontend|front-end|react|next\.?js|ui|page|feature|implement|dashboard|game|prototype|mvp|extension)\b/g],
-  ['Fixing bugs', /\b(bug|bugs|error|errors|fix|fixing|broken|crash|crashing|failing|fails|doesn'?t work|not working|issue|traceback|exception|stack trace|debug)\b/g],
-  ['Automation & agents', /\b(automate|automation|workflow|n8n|zapier|make\.com|agent|agents|cron|schedule|scheduled|webhook|integration|mcp|pipeline|bot|scrape|scraper)\b/g],
-  ['Writing & content', /\b(write|writing|rewrite|script|post|linkedin|email|copy|blog|article|caption|newsletter|youtube|outline|tweet|thread|hook|title|description|proposal)\b/g],
-  ['Data & analysis', /\b(data|analy[sz]e|analysis|csv|spreadsheet|sheet|excel|chart|report|metrics|sql|database|numbers|stats|dashboard|forecast)\b/g],
-  ['Research & learning', /\b(research|explain|what is|how does|how do|learn|compare|summari[sz]e|understand|teach|why does|find out)\b/g],
-  ['Design & media', /\b(design|logo|thumbnail|image|images|video|animation|animate|color|font|style|brand|branding|figma|render|edit|photo|music)\b/g],
-  ['DevOps & setup', /\b(deploy|deployment|install|setup|set up|config|configure|server|docker|git|github|vercel|netlify|env|ssh|vps|aws|domain|dns|ci)\b/g],
-  ['Refactoring & cleanup', /\b(refactor|clean ?up|organi[sz]e|rename|simplify|restructure|reorgani[sz]e|migrate|migration|tidy)\b/g],
-  ['Testing & review', /\b(test|tests|testing|review|audit|verify|check|qa|lint|coverage)\b/g],
+  cat('Frontend & UI', 'frontend front-end react next.js nextjs vite tailwind css html ui ux component* komponent* layout* landing_page strona* stron* ekran* widok* makiet* dashboard* panel* przycisk* formularz* responsyw* svelte vue shadcn'),
+  cat('Mobile apps', 'flutter dart ios android swift swiftui kotlin xcode apk aplikacj*_mobiln* mobile* telefon* symulator* simulator testflight fcm push*'),
+  cat('Backend & APIs', 'backend api* endpoint* fastapi express django flask route* auth* oauth token* webhook* rest graphql server-side serwis* usług* worker* kolejk* queue* microservice*'),
+  cat('GIS & geodata', 'gis postgis gdal qgis shapefile geojson geotiff wms wfs mapa* map* mapbox leaflet openlayers warstw* geocod* współrzędn* epsg'),
+  cat('Data & databases', 'sql postgres* postgresql sqlite mysql baz*_danych database* migracj*_baz* schema* schemat* etl csv parquet dane danych tabel* index* indeks* zapytani* query s3 bucket* duckdb redis'),
+  cat('AI agents & LLMs', 'agent* subagent* llm* prompt* model* claude codex gpt* openai anthropic gemini antigravity mcp embedding* rag skill* asystent* assistant* inference token*'),
+  cat('Infra & DevOps', 'serwer* server* ssh docker* kubernetes k8s systemd nginx vps aws azure gcp terraform deploy* wdroż* wdroz* ci cd dns domen* ram swap* oom pamię* pamie* dysk* volume* backup* tls cron kontener* container*'),
+  cat('Debugging & incidents', 'bug* error* fix* crash* broken failing traceback exception* debug* błąd* błęd* bled* napraw* nie_działa* nie_dziala* psuje zepsu* wywala* popraw* log* awari* padł* padl*'),
+  cat('Testing & QA', 'test* e2e playwright pytest jest vitest review* audit* audyt* qa lint* coverage weryfik* zweryfikuj przetestuj przejrzyj sprawdź_czy'),
+  cat('Refactoring & architecture', 'refactor* refaktor* architektur* architecture clean_up cleanup restructure* uporządkuj uporzadkuj uprość monorepo modu* rozbij* przepisz* rewrite* migrat* przenieś przenies'),
+  cat('Automation & integrations', 'automat* automation* workflow* n8n zapier integracj* integration* bot* slack discord gmail calendar kalendarz* mail* scrap* harmonogram* scheduled*'),
+  cat('Docs & writing', 'readme dokumentacj* docs napisz napisać tekst* opis* post* artyku* copy newsletter linkedin wiadomoś* notatk* raport*'),
+  cat('Research & planning', 'research* zbadaj sprawdź sprawdz wyjaśnij wyjasnij dlaczego jak_działa porównaj porownaj compare explain plan* zaplanuj strategi* koszt* cennik* pricing przeanalizuj analiz* propozycj* zaproponuj'),
+  cat('Design & media', 'design* logo* figma wideo video* animacj* animation* kolor* color* czcion* font* grafik* obraz* image* zdjęci* photo* ikon* icon* muzyk* music brand* styl*'),
 ];
 
 export function categorize(text) {
@@ -51,7 +57,9 @@ export function newAgg() {
     interrupts: 0, absolutelyRight: 0, greatQuestion: 0, claudeWords: 0, assistantTurns: 0,
     gitCommits: 0, gitPushes: 0, webSearches: 0, webFetches: 0, subagentsSpawned: 0, todoUpdates: 0,
     linesWritten: 0, filesTouched: 0,
-    entrypoints: {}, versions: {},
+    entrypoints: {}, versions: {}, notable: {},
+    promptsAuto: 0, promptChars: 0, screenshots: 0, kurwa: 0, swearHits: 0, nieDziala: 0, goOn: 0, shortPrompts: 0, laughs: 0, ultrathink: 0,
+    letMe: 0, perfect: 0, checkmarks: 0, agentSorry: 0, youreRight: 0,
     firstPrompt: null, longestPrompt: null,
   };
 }
@@ -62,12 +70,21 @@ export function scorePrompt(A, prompt) {
   const words = wordCount(prompt);
   A.promptWords += words;
   const low = prompt.toLowerCase();
-  if (/\b(please|pls|plz)\b/.test(low)) A.please++;
-  if (/\b(thank you|thanks|thx|ty|appreciate it)\b/.test(low)) A.thanks++;
-  if (/\b(sorry|my bad|apologies)\b/.test(low)) A.sorry++;
-  if (/\b(wtf|wth|ffs|fuck\w*|shit\w*|damn\w*|goddamn|ugh+|bruh)\b/.test(low)) A.swears++;
-  if (/\b(that'?s wrong|still (not|broken|doesn'?t|isn'?t)|not what i (asked|wanted)|doesn'?t work|try again|you broke|nope)\b/.test(low)) A.pushback++;
-  if (/\b(wow|amazing|incredible|perfect|beautiful|love it|nailed it|awesome|insane)\b/.test(low)) A.wow++;
+  A.promptChars += prompt.length;
+  const cnt = re => (low.match(re) || []).length;
+  A.kurwa += cnt(/kurw\p{L}*/gu);
+  A.swearHits += cnt(/(?<![\p{L}\p{N}])(wtf|ffs|fuck\p{L}*|shit\p{L}*|kurw\p{L}*|kurde|cholera|jprdl|chuj\p{L}*|pierdol\p{L}*|japierdol\p{L}*|wkurw\p{L}*|jeban\p{L}*|zajeb\p{L}*|dojeb\p{L}*)(?![\p{L}\p{N}])/gu);
+  A.nieDziala += cnt(/(nie działa|nie dziala|doesn'?t work|not working|dalej nie|nadal nie|wciąż nie|wciaz nie|still broken)/gu);
+  A.laughs += cnt(/(?<![\p{L}\p{N}])(xd+|haha\p{L}*|lol|lmao|😂|🤣)/gu);
+  A.ultrathink += cnt(/ultrathink|think hard/gu);
+  if (words <= 2) A.shortPrompts++;
+  if (/^(ok|okej|okay|oki|dalej|tak|yes|go|kontynuuj|continue|działaj|dzialaj|rób|rob|zrób|zrob|next|dawaj|lecimy|jedziemy|leć|lec|śmiało|smialo|git|spoko|zgoda|y)[.!\s]*$/u.test(low.trim())) A.goOn++;
+  if (/(?<![\p{L}\p{N}])(please|pls|plz|proszę|prosze|poproszę|poprosze|plis)/u.test(low)) A.please++;
+  if (/(?<![\p{L}\p{N}])(thank you|thanks|thx|appreciate it|dzięki|dzieki|dziękuję|dziekuje|dzięks|dziena)/u.test(low)) A.thanks++;
+  if (/(?<![\p{L}\p{N}])(sorry|my bad|apologies|przepraszam|sorka|sory|mój błąd)/u.test(low)) A.sorry++;
+  if (/(?<![\p{L}\p{N}])(wtf|wth|ffs|fuck\p{L}*|shit\p{L}*|damn\p{L}*|goddamn|ugh+|bruh|kurw\p{L}*|kurde|kurcze|kurczę|cholera|jprdl|chuj\p{L}*|pierdol\p{L}*|japierdol\p{L}*|wkurw\p{L}*)(?![\p{L}\p{N}])/u.test(low)) A.swears++;
+  if (/(?<![\p{L}\p{N}])(that'?s wrong|still (not|broken|doesn'?t|isn'?t)|not what i (asked|wanted)|doesn'?t work|try again|you broke|nope|dalej nie|nadal nie|wciąż nie|wciaz nie|nie działa|nie dziala|to nie to|źle|zle|spróbuj jeszcze|zepsułeś|zepsules|nie o to)(?![\p{L}\p{N}])/u.test(low)) A.pushback++;
+  if (/(?<![\p{L}\p{N}])(wow|amazing|incredible|perfect|beautiful|love it|nailed it|awesome|insane|świetnie|swietnie|idealnie|zajebiście|zajebiscie|genialnie|petarda|ekstra|mega|super)(?![\p{L}\p{N}])/u.test(low)) A.wow++;
   if (prompt.includes('?')) A.questions++;
   const letters = prompt.replace(/[^A-Za-z]/g, '');
   if (letters.length >= 12 && letters.replace(/[^A-Z]/g, '').length / letters.length > 0.75) A.allCaps++;
@@ -77,6 +94,11 @@ export function scorePrompt(A, prompt) {
 // Counts one Claude reply's text: words and the catchphrases.
 export function scoreReply(A, text) {
   A.claudeWords += wordCount(text);
-  if (/absolutely right/i.test(text)) A.absolutelyRight++;
+  if (/absolutely right|masz (całkowitą |absolutną |zupełną )?rację/i.test(text)) A.absolutelyRight++;
+  if (/you'?re (absolutely |completely |totally )?right|masz rację|masz racje/i.test(text)) A.youreRight++;
+  A.letMe += (text.match(/(?<![\p{L}])(let me|sprawdzę|sprawdze|zobaczę|zobacze|teraz sprawdz)/giu) || []).length;
+  A.perfect += (text.match(/(?<![\p{L}])(perfect|excellent|świetnie|swietnie|doskonale|idealnie)!/giu) || []).length;
+  A.checkmarks += (text.match(/✅/gu) || []).length;
+  if (/(?<![\p{L}])(i apologi[sz]e|sorry for|przepraszam)/iu.test(text)) A.agentSorry++;
   if (/great question/i.test(text)) A.greatQuestion++;
 }

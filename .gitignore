@@ -1,3 +1,14 @@
 node_modules/
 .DS_Store
 *.log
+
+# Personal: your config, outputs and prompt shortlists
+wrapped.config.json
+prompt-candidates*.json
+claude-wrapped-*.json
+claude-wrapped-*.html
+*.mp4
+*.wav
+out/
+inputs/
+*-inputs/

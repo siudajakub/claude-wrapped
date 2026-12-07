@@ -1,0 +1,56 @@
+{
+  "year": 2026,
+  "name": "Alex",
+  "out": "~/claude-wrapped",
+  "local": {
+    "defaults": true,
+    "extra": [
+      {
+        "type": "claude",
+        "dir": "~/backups/old-laptop/.claude/projects",
+        "label": "old laptop"
+      },
+      {
+        "type": "codex",
+        "dir": "~/backups/old-laptop/.codex/sessions",
+        "label": "old laptop"
+      },
+      {
+        "type": "codex",
+        "dir": "~/backups/old-laptop/.codex/archived_sessions",
+        "label": "old laptop, archived"
+      },
+      {
+        "type": "antigravity",
+        "dir": "~/backups/old-laptop/.gemini/antigravity",
+        "label": "old laptop"
+      }
+    ]
+  },
+  "remotes": [
+    {
+      "host": "my-devbox",
+      "dir": "/tmp/claude-wrapped-scan",
+      "workers": 2
+    }
+  ],
+  "projectAliases": {
+    "checkout-api-v2": "checkout-api",
+    "web-frontend": "checkout-api"
+  },
+  "featured": {
+    "funny": {
+      "text": "you deleted the migrations folder. why would you delete the migrations folder. put it back",
+      "date": "2026-05-09",
+      "tool": "Claude Code",
+      "why": "Calm at first. Then less calm."
+    },
+    "flex": {
+      "text": "Split the ingest service into three workers, run the migration on a copy first, benchmark p95 before and after, then open the PR. One agent per worker, in parallel.",
+      "date": "2026-10-14",
+      "tool": "Claude Code",
+      "why": "Sent on your biggest day of the year."
+    }
+  },
+  "autoRepeat": 10
+}

@@ -1,0 +1,1203 @@
+{
+ "version": 3,
+ "year": 2026,
+ "name": "Alex",
+ "generatedAt": "2026-12-07T12:00:00.000Z",
+ "coverage": {
+  "firstDay": "2026-03-02",
+  "lastDay": "2026-12-07",
+  "codeFirstDay": "2026-03-02",
+  "partial": false,
+  "files": 8400,
+  "duplicatesSkipped": 1200,
+  "machines": [
+   "Mac",
+   "devbox"
+  ],
+  "failed": [],
+  "chat": false
+ },
+ "totals": {
+  "sessions": 2600,
+  "sessionsTyped": 2600,
+  "subSessions": 3100,
+  "prompts": 9200,
+  "promptsTyped": 9200,
+  "promptsAuto": 10800,
+  "replies": 120000,
+  "agentHours": 3400,
+  "wallHours": 980,
+  "peakParallel": 24,
+  "peakParallelAt": "2026-10-14T13:20:00.000Z",
+  "activeHours": 980,
+  "minutes": 58800,
+  "claudeHours": 2100,
+  "activeDays": 218,
+  "longestStreak": 60,
+  "streakEnd": "2026-12-07",
+  "tokens": 52000000000,
+  "input": 900000000,
+  "output": 210000000,
+  "cacheRead": 50000000000,
+  "cacheWrite": 890000000,
+  "claudeWords": 4800000,
+  "promptWords": 610000,
+  "linesWritten": 1200000,
+  "filesTouched": 14000,
+  "subagents": 5200,
+  "commits": 2400,
+  "pushes": 900,
+  "webSearches": 4100,
+  "webFetches": 2300,
+  "toolCalls": 310000,
+  "projects": 64,
+  "versions": 70,
+  "medianSessionMin": 18,
+  "chats": 0,
+  "codeSessions": 2600,
+  "delegatedToCodex": 180
+ },
+ "chat": null,
+ "sources": [
+  {
+   "key": "claude",
+   "label": "Claude Code",
+   "sessions": 1500,
+   "prompts": 5100,
+   "autoPrompts": 6200,
+   "replies": 70000,
+   "agentHours": 1900,
+   "hours": 560,
+   "tokens": 31000000000,
+   "subagents": 1900,
+   "delegated": 0,
+   "first": "2026-03-02",
+   "last": "2026-12-07",
+   "topModel": "Opus 5.5",
+   "topTools": [
+    {
+     "name": "Bash",
+     "count": 60000
+    },
+    {
+     "name": "Read",
+     "count": 41000
+    },
+    {
+     "name": "Edit",
+     "count": 30000
+    }
+   ],
+   "share": 0.55
+  },
+  {
+   "key": "codex",
+   "label": "Codex",
+   "sessions": 1000,
+   "prompts": 3700,
+   "autoPrompts": 4400,
+   "replies": 45000,
+   "agentHours": 1400,
+   "hours": 400,
+   "tokens": 20800000000,
+   "subagents": 1200,
+   "delegated": 180,
+   "first": "2026-03-09",
+   "last": "2026-12-07",
+   "topModel": "GPT-6.2 Sol",
+   "topTools": [
+    {
+     "name": "Bash",
+     "count": 50000
+    },
+    {
+     "name": "Edit",
+     "count": 21000
+    },
+    {
+     "name": "Agent",
+     "count": 1200
+    }
+   ],
+   "share": 0.4
+  },
+  {
+   "key": "antigravity",
+   "label": "Antigravity",
+   "sessions": 100,
+   "prompts": 400,
+   "autoPrompts": 200,
+   "replies": 5000,
+   "agentHours": 100,
+   "hours": 20,
+   "tokens": 200000000,
+   "subagents": 0,
+   "delegated": 0,
+   "first": "2026-05-04",
+   "last": "2026-09-20",
+   "topModel": "Gemini 3 Pro",
+   "topTools": [
+    {
+     "name": "Read",
+     "count": 3000
+    },
+    {
+     "name": "Edit",
+     "count": 1800
+    },
+    {
+     "name": "Bash",
+     "count": 1500
+    }
+   ],
+   "share": 0.05
+  }
+ ],
+ "monthly": [
+  {
+   "claude": 0,
+   "codex": 0,
+   "antigravity": 0,
+   "auto": 0,
+   "agentHours": 0
+  },
+  {
+   "claude": 0,
+   "codex": 0,
+   "antigravity": 0,
+   "auto": 0,
+   "agentHours": 0
+  },
+  {
+   "claude": 238,
+   "codex": 170,
+   "antigravity": 0,
+   "auto": 396,
+   "agentHours": 90
+  },
+  {
+   "claude": 273,
+   "codex": 195,
+   "antigravity": 0,
+   "auto": 455,
+   "agentHours": 104
+  },
+  {
+   "claude": 308,
+   "codex": 220,
+   "antigravity": 29,
+   "auto": 513,
+   "agentHours": 117
+  },
+  {
+   "claude": 343,
+   "codex": 245,
+   "antigravity": 32,
+   "auto": 571,
+   "agentHours": 130
+  },
+  {
+   "claude": 378,
+   "codex": 270,
+   "antigravity": 36,
+   "auto": 630,
+   "agentHours": 144
+  },
+  {
+   "claude": 413,
+   "codex": 295,
+   "antigravity": 39,
+   "auto": 688,
+   "agentHours": 157
+  },
+  {
+   "claude": 448,
+   "codex": 320,
+   "antigravity": 42,
+   "auto": 746,
+   "agentHours": 170
+  },
+  {
+   "claude": 482,
+   "codex": 345,
+   "antigravity": 0,
+   "auto": 804,
+   "agentHours": 184
+  },
+  {
+   "claude": 518,
+   "codex": 370,
+   "antigravity": 0,
+   "auto": 863,
+   "agentHours": 197
+  },
+  {
+   "claude": 553,
+   "codex": 395,
+   "antigravity": 0,
+   "auto": 921,
+   "agentHours": 210
+  }
+ ],
+ "streak": {
+  "days": 60,
+  "end": "2026-12-07",
+  "current": 60,
+  "ongoing": true
+ },
+ "firstActive": "2026-03-02",
+ "daysSinceStart": 281,
+ "stack": {
+  "mcp": [
+   {
+    "name": "github",
+    "calls": 1800
+   },
+   {
+    "name": "playwright",
+    "calls": 1400
+   },
+   {
+    "name": "postgres",
+    "calls": 900
+   },
+   {
+    "name": "linear",
+    "calls": 600
+   },
+   {
+    "name": "figma",
+    "calls": 420
+   },
+   {
+    "name": "sentry",
+    "calls": 300
+   },
+   {
+    "name": "context7",
+    "calls": 260
+   },
+   {
+    "name": "slack",
+    "calls": 140
+   }
+  ],
+  "mcpCalls": 5820,
+  "skills": [
+   {
+    "name": "frontend-design",
+    "uses": 520
+   },
+   {
+    "name": "webapp-testing",
+    "uses": 410
+   },
+   {
+    "name": "research",
+    "uses": 330
+   },
+   {
+    "name": "pdf",
+    "uses": 210
+   },
+   {
+    "name": "commit-work",
+    "uses": 190
+   },
+   {
+    "name": "release-notes",
+    "uses": 120
+   },
+   {
+    "name": "db-migrations",
+    "uses": 90
+   },
+   {
+    "name": "xlsx",
+    "uses": 60
+   }
+  ],
+  "skillUses": 1930,
+  "subagents": 5200,
+  "delegations": 180,
+  "agentTypes": [
+   {
+    "name": "general-purpose",
+    "count": 2100
+   },
+   {
+    "name": "worker",
+    "count": 1500
+   },
+   {
+    "name": "Explore",
+    "count": 900
+   },
+   {
+    "name": "codex-agent",
+    "count": 500
+   },
+   {
+    "name": "Plan",
+    "count": 150
+   },
+   {
+    "name": "web-fetch",
+    "count": 50
+   }
+  ],
+  "notable": [
+   {
+    "name": "WebSearch",
+    "calls": 4100
+   },
+   {
+    "name": "WebFetch",
+    "calls": 2300
+   },
+   {
+    "name": "Monitor",
+    "calls": 900
+   },
+   {
+    "name": "TaskStop",
+    "calls": 300
+   },
+   {
+    "name": "request_user_input",
+    "calls": 210
+   },
+   {
+    "name": "TaskUpdate",
+    "calls": 160
+   },
+   {
+    "name": "NotebookEdit",
+    "calls": 40
+   },
+   {
+    "name": "view_image",
+    "calls": 30
+   }
+  ]
+ },
+ "featured": {
+  "funny": {
+   "text": "you deleted the migrations folder. why would you delete the migrations folder. put it back",
+   "date": "2026-05-09",
+   "tool": "Claude Code",
+   "why": "Calm at first. Then less calm."
+  },
+  "flex": {
+   "text": "Split the ingest service into three workers, run the migration on a copy first, benchmark p95 before and after, and only then open the PR. Use agents in parallel, one per worker.",
+   "date": "2026-10-14",
+   "tool": "Claude Code",
+   "why": "Sent on your biggest day of the year, with 24 agents running at once."
+  }
+ },
+ "bigDay": {
+  "date": "2026-10-14",
+  "agentHours": 88.5,
+  "wallHours": 19.5,
+  "sessions": 96,
+  "prompts": 410,
+  "peakParallel": 24
+ },
+ "receiptsList": [
+  {
+   "key": "agentHours",
+   "label": "agent-hours of work",
+   "value": 3400
+  },
+  {
+   "key": "linesWritten",
+   "label": "lines of code written by your agents",
+   "value": 1200000
+  },
+  {
+   "key": "commits",
+   "label": "git commits",
+   "value": 2400,
+   "sub": "900 pushes"
+  },
+  {
+   "key": "subagents",
+   "label": "subagents spawned",
+   "value": 5200
+  },
+  {
+   "key": "letMe",
+   "label": "times an agent said \"Let me…\"",
+   "value": 12000
+  },
+  {
+   "key": "youreRight",
+   "label": "\"You're absolutely right\"",
+   "value": 340
+  },
+  {
+   "key": "goOn",
+   "label": "one-word \"ok / continue\" prompts",
+   "value": 180
+  },
+  {
+   "key": "kurwa",
+   "label": "swear words aimed at machines",
+   "value": 60
+  },
+  {
+   "key": "nieDziala",
+   "label": "\"still broken\" / \"doesn't work\"",
+   "value": 210
+  },
+  {
+   "key": "screenshots",
+   "label": "screenshots pasted",
+   "value": 390
+  },
+  {
+   "key": "interrupts",
+   "label": "times you hit Esc mid-answer",
+   "value": 250
+  },
+  {
+   "key": "checkmarks",
+   "label": "✅ emojis from agents",
+   "value": 700
+  },
+  {
+   "key": "perfect",
+   "label": "\"Perfect!\" from agents",
+   "value": 90
+  },
+  {
+   "key": "webSearches",
+   "label": "web searches",
+   "value": 4100
+  },
+  {
+   "key": "chars",
+   "label": "characters you typed",
+   "value": 4300000
+  }
+ ],
+ "value": {
+  "usd": 21000,
+  "usdClaude": 14000,
+  "perActiveDay": 96.33,
+  "topPct": 0.5,
+  "topRaw": 0.3,
+  "benchmark": "Anthropic: about $13 per developer per active day, under $30 for 90% of users"
+ },
+ "models": [
+  {
+   "name": "Opus 5.5",
+   "family": "opus",
+   "maker": "anthropic",
+   "msgs": 61000,
+   "tokens": 24000000000,
+   "output": 70000000,
+   "usd": 9800,
+   "share": 0.38
+  },
+  {
+   "name": "GPT-6.2 Sol",
+   "family": "gpt",
+   "maker": "openai",
+   "msgs": 40000,
+   "tokens": 15000000000,
+   "output": 40000000,
+   "usd": 3100,
+   "share": 0.25
+  },
+  {
+   "name": "Sonnet 5.5",
+   "family": "sonnet",
+   "maker": "anthropic",
+   "msgs": 26000,
+   "tokens": 7000000000,
+   "output": 30000000,
+   "usd": 1900,
+   "share": 0.16
+  },
+  {
+   "name": "GPT-5.6 Sol",
+   "family": "gpt",
+   "maker": "openai",
+   "msgs": 18000,
+   "tokens": 5000000000,
+   "output": 15000000,
+   "usd": 4200,
+   "share": 0.11
+  },
+  {
+   "name": "Fable 5.2",
+   "family": "fable",
+   "maker": "anthropic",
+   "msgs": 9000,
+   "tokens": 900000000,
+   "output": 6000000,
+   "usd": 1700,
+   "share": 0.06
+  },
+  {
+   "name": "Gemini 3 Pro",
+   "family": "gemini",
+   "maker": "google",
+   "msgs": 6000,
+   "tokens": 200000000,
+   "output": 2000000,
+   "usd": 300,
+   "share": 0.04
+  }
+ ],
+ "projects": [
+  {
+   "name": "checkout-api",
+   "hours": 310.5,
+   "sessions": 420,
+   "prompts": 2100,
+   "tools": [
+    "Claude Code",
+    "Codex"
+   ]
+  },
+  {
+   "name": "design-system",
+   "hours": 205.0,
+   "sessions": 260,
+   "prompts": 1500,
+   "tools": [
+    "Claude Code"
+   ]
+  },
+  {
+   "name": "side-project",
+   "hours": 140.2,
+   "sessions": 190,
+   "prompts": 900,
+   "tools": [
+    "Codex",
+    "Claude Code",
+    "Antigravity"
+   ]
+  },
+  {
+   "name": "data-pipeline",
+   "hours": 120.8,
+   "sessions": 150,
+   "prompts": 760,
+   "tools": [
+    "Codex"
+   ]
+  },
+  {
+   "name": "mobile-app",
+   "hours": 96.4,
+   "sessions": 120,
+   "prompts": 610,
+   "tools": [
+    "Claude Code",
+    "Antigravity"
+   ]
+  },
+  {
+   "name": "infra",
+   "hours": 60.0,
+   "sessions": 90,
+   "prompts": 380,
+   "tools": [
+    "Claude Code",
+    "Codex"
+   ]
+  }
+ ],
+ "skills": [
+  {
+   "name": "frontend-design",
+   "count": 520
+  },
+  {
+   "name": "webapp-testing",
+   "count": 410
+  },
+  {
+   "name": "research",
+   "count": 330
+  },
+  {
+   "name": "pdf",
+   "count": 210
+  },
+  {
+   "name": "commit-work",
+   "count": 190
+  }
+ ],
+ "slash": [
+  {
+   "name": "review",
+   "count": 140
+  },
+  {
+   "name": "compact",
+   "count": 90
+  },
+  {
+   "name": "ship",
+   "count": 60
+  },
+  {
+   "name": "init",
+   "count": 50
+  },
+  {
+   "name": "simplify",
+   "count": 30
+  }
+ ],
+ "tools": [
+  {
+   "name": "Bash",
+   "count": 111000
+  },
+  {
+   "name": "Read",
+   "count": 50000
+  },
+  {
+   "name": "Edit",
+   "count": 52000
+  },
+  {
+   "name": "Grep",
+   "count": 20000
+  },
+  {
+   "name": "Write",
+   "count": 9000
+  },
+  {
+   "name": "MCP",
+   "count": 5820
+  },
+  {
+   "name": "Agent",
+   "count": 5200
+  },
+  {
+   "name": "WebSearch",
+   "count": 4100
+  }
+ ],
+ "mcp": [
+  {
+   "name": "github",
+   "count": 1800
+  },
+  {
+   "name": "playwright",
+   "count": 1400
+  },
+  {
+   "name": "postgres",
+   "count": 900
+  },
+  {
+   "name": "linear",
+   "count": 600
+  },
+  {
+   "name": "figma",
+   "count": 420
+  }
+ ],
+ "agentTypes": [
+  {
+   "name": "general-purpose",
+   "count": 2100
+  },
+  {
+   "name": "worker",
+   "count": 1500
+  },
+  {
+   "name": "Explore",
+   "count": 900
+  },
+  {
+   "name": "codex-agent",
+   "count": 500
+  },
+  {
+   "name": "Plan",
+   "count": 150
+  }
+ ],
+ "langs": [
+  {
+   "name": "TypeScript",
+   "count": 90000,
+   "share": 0.36
+  },
+  {
+   "name": "Python",
+   "count": 60000,
+   "share": 0.24
+  },
+  {
+   "name": "Markdown",
+   "count": 35000,
+   "share": 0.14
+  },
+  {
+   "name": "SQL",
+   "count": 20000,
+   "share": 0.08
+  },
+  {
+   "name": "Go",
+   "count": 15000,
+   "share": 0.06
+  },
+  {
+   "name": "CSS",
+   "count": 12000,
+   "share": 0.05
+  },
+  {
+   "name": "Shell",
+   "count": 10000,
+   "share": 0.04
+  },
+  {
+   "name": "YAML",
+   "count": 8000,
+   "share": 0.03
+  }
+ ],
+ "useCases": [
+  {
+   "name": "Backend & APIs",
+   "sessions": 420,
+   "prompts": 1600,
+   "share": 0.17391304347826086
+  },
+  {
+   "name": "Frontend & UI",
+   "sessions": 380,
+   "prompts": 1400,
+   "share": 0.15217391304347827
+  },
+  {
+   "name": "Testing & QA",
+   "sessions": 300,
+   "prompts": 1100,
+   "share": 0.11956521739130435
+  },
+  {
+   "name": "AI agents & LLMs",
+   "sessions": 260,
+   "prompts": 950,
+   "share": 0.10326086956521739
+  },
+  {
+   "name": "Infra & DevOps",
+   "sessions": 220,
+   "prompts": 820,
+   "share": 0.0891304347826087
+  },
+  {
+   "name": "Data & databases",
+   "sessions": 200,
+   "prompts": 760,
+   "share": 0.08260869565217391
+  },
+  {
+   "name": "Debugging & incidents",
+   "sessions": 190,
+   "prompts": 700,
+   "share": 0.07608695652173914
+  },
+  {
+   "name": "Refactoring & architecture",
+   "sessions": 160,
+   "prompts": 600,
+   "share": 0.06521739130434782
+  },
+  {
+   "name": "Research & planning",
+   "sessions": 140,
+   "prompts": 520,
+   "share": 0.05652173913043478
+  },
+  {
+   "name": "Docs & writing",
+   "sessions": 110,
+   "prompts": 400,
+   "share": 0.043478260869565216
+  },
+  {
+   "name": "Mobile apps",
+   "sessions": 80,
+   "prompts": 250,
+   "share": 0.02717391304347826
+  },
+  {
+   "name": "Design & media",
+   "sessions": 40,
+   "prompts": 100,
+   "share": 0.010869565217391304
+  }
+ ],
+ "clock": {
+  "hours": [
+   40,
+   20,
+   8,
+   3,
+   1,
+   2,
+   10,
+   60,
+   210,
+   520,
+   760,
+   840,
+   700,
+   820,
+   900,
+   880,
+   760,
+   600,
+   420,
+   380,
+   400,
+   330,
+   200,
+   90
+  ],
+  "peakHour": 14,
+  "peakLabel": "2 PM",
+  "label": "Afternoon Grinder"
+ },
+ "weekdays": [
+  600,
+  1500,
+  1600,
+  1550,
+  1500,
+  1400,
+  1050
+ ],
+ "heat": {
+  "2026-03-02": 23,
+  "2026-03-03": 10,
+  "2026-03-04": 72,
+  "2026-03-05": 78,
+  "2026-03-06": 68,
+  "2026-03-07": 15,
+  "2026-03-08": 12,
+  "2026-03-09": 74,
+  "2026-03-10": 76,
+  "2026-03-11": 32,
+  "2026-03-14": 78,
+  "2026-03-15": 32,
+  "2026-03-16": 21,
+  "2026-03-17": 22,
+  "2026-03-18": 77,
+  "2026-03-19": 27,
+  "2026-03-20": 77,
+  "2026-03-22": 74,
+  "2026-03-26": 72,
+  "2026-03-27": 44,
+  "2026-03-28": 62,
+  "2026-03-29": 35,
+  "2026-04-01": 77,
+  "2026-04-02": 67,
+  "2026-04-05": 13,
+  "2026-04-06": 57,
+  "2026-04-07": 47,
+  "2026-04-08": 66,
+  "2026-04-09": 89,
+  "2026-04-10": 75,
+  "2026-04-13": 48,
+  "2026-04-16": 15,
+  "2026-04-18": 89,
+  "2026-04-19": 43,
+  "2026-04-23": 53,
+  "2026-04-25": 63,
+  "2026-04-26": 82,
+  "2026-04-27": 11,
+  "2026-04-28": 40,
+  "2026-04-29": 35,
+  "2026-04-30": 67,
+  "2026-05-01": 61,
+  "2026-05-02": 39,
+  "2026-05-06": 57,
+  "2026-05-09": 33,
+  "2026-05-10": 26,
+  "2026-05-11": 88,
+  "2026-05-12": 66,
+  "2026-05-14": 40,
+  "2026-05-15": 57,
+  "2026-05-16": 82,
+  "2026-05-20": 83,
+  "2026-05-23": 75,
+  "2026-05-24": 55,
+  "2026-05-25": 65,
+  "2026-05-27": 12,
+  "2026-05-29": 18,
+  "2026-05-30": 10,
+  "2026-05-31": 76,
+  "2026-06-01": 16,
+  "2026-06-03": 13,
+  "2026-06-05": 23,
+  "2026-06-06": 48,
+  "2026-06-07": 64,
+  "2026-06-08": 66,
+  "2026-06-10": 65,
+  "2026-06-11": 22,
+  "2026-06-12": 47,
+  "2026-06-13": 65,
+  "2026-06-15": 6,
+  "2026-06-16": 71,
+  "2026-06-17": 73,
+  "2026-06-19": 42,
+  "2026-06-22": 37,
+  "2026-06-23": 25,
+  "2026-06-24": 32,
+  "2026-06-25": 68,
+  "2026-06-26": 32,
+  "2026-06-27": 28,
+  "2026-06-30": 33,
+  "2026-07-01": 67,
+  "2026-07-02": 7,
+  "2026-07-04": 64,
+  "2026-07-05": 81,
+  "2026-07-07": 48,
+  "2026-07-09": 32,
+  "2026-07-10": 64,
+  "2026-07-11": 30,
+  "2026-07-12": 82,
+  "2026-07-14": 87,
+  "2026-07-15": 86,
+  "2026-07-16": 88,
+  "2026-07-17": 53,
+  "2026-07-18": 29,
+  "2026-07-19": 26,
+  "2026-07-20": 85,
+  "2026-07-21": 54,
+  "2026-07-22": 14,
+  "2026-07-23": 25,
+  "2026-07-25": 79,
+  "2026-07-28": 80,
+  "2026-07-30": 48,
+  "2026-07-31": 74,
+  "2026-08-01": 5,
+  "2026-08-02": 87,
+  "2026-08-03": 21,
+  "2026-08-04": 28,
+  "2026-08-06": 36,
+  "2026-08-07": 68,
+  "2026-08-08": 79,
+  "2026-08-09": 73,
+  "2026-08-10": 20,
+  "2026-08-11": 49,
+  "2026-08-13": 70,
+  "2026-08-14": 68,
+  "2026-08-15": 23,
+  "2026-08-16": 6,
+  "2026-08-18": 81,
+  "2026-08-19": 23,
+  "2026-08-20": 64,
+  "2026-08-21": 19,
+  "2026-08-22": 45,
+  "2026-08-23": 71,
+  "2026-08-24": 17,
+  "2026-08-26": 28,
+  "2026-08-27": 16,
+  "2026-08-28": 75,
+  "2026-08-29": 12,
+  "2026-08-30": 82,
+  "2026-09-01": 29,
+  "2026-09-02": 61,
+  "2026-09-03": 65,
+  "2026-09-04": 35,
+  "2026-09-05": 37,
+  "2026-09-08": 61,
+  "2026-09-09": 19,
+  "2026-09-10": 44,
+  "2026-09-11": 34,
+  "2026-09-12": 31,
+  "2026-09-13": 19,
+  "2026-09-15": 86,
+  "2026-09-16": 22,
+  "2026-09-17": 21,
+  "2026-09-19": 16,
+  "2026-09-20": 66,
+  "2026-09-21": 89,
+  "2026-09-23": 59,
+  "2026-09-25": 57,
+  "2026-09-26": 44,
+  "2026-09-27": 50,
+  "2026-09-28": 74,
+  "2026-09-29": 6,
+  "2026-09-30": 70,
+  "2026-10-01": 69,
+  "2026-10-03": 33,
+  "2026-10-05": 37,
+  "2026-10-06": 27,
+  "2026-10-07": 20,
+  "2026-10-10": 40,
+  "2026-10-11": 43,
+  "2026-10-13": 42,
+  "2026-10-14": 70,
+  "2026-10-15": 18,
+  "2026-10-16": 77,
+  "2026-10-17": 21,
+  "2026-10-18": 78,
+  "2026-10-19": 74,
+  "2026-10-20": 18,
+  "2026-10-21": 68,
+  "2026-10-23": 43,
+  "2026-10-24": 72,
+  "2026-10-25": 41,
+  "2026-10-28": 16,
+  "2026-10-29": 67,
+  "2026-10-30": 58,
+  "2026-10-31": 23,
+  "2026-11-01": 56,
+  "2026-11-02": 27,
+  "2026-11-05": 20,
+  "2026-11-06": 39,
+  "2026-11-08": 74,
+  "2026-11-10": 27,
+  "2026-11-11": 74,
+  "2026-11-12": 64,
+  "2026-11-14": 15,
+  "2026-11-16": 46,
+  "2026-11-17": 29,
+  "2026-11-20": 59,
+  "2026-11-21": 29,
+  "2026-11-22": 77,
+  "2026-11-23": 20,
+  "2026-11-25": 48,
+  "2026-11-26": 48,
+  "2026-11-27": 12,
+  "2026-11-28": 60,
+  "2026-11-29": 15,
+  "2026-12-02": 21,
+  "2026-12-03": 43,
+  "2026-12-04": 21,
+  "2026-12-05": 10,
+  "2026-12-06": 74,
+  "2026-12-07": 41,
+  "2026-12-01": 28,
+  "2026-11-30": 61,
+  "2026-11-24": 39,
+  "2026-11-19": 51,
+  "2026-11-18": 73,
+  "2026-11-15": 28,
+  "2026-11-13": 75,
+  "2026-11-09": 77,
+  "2026-11-07": 12,
+  "2026-11-04": 13,
+  "2026-11-03": 15,
+  "2026-10-27": 12,
+  "2026-10-26": 78,
+  "2026-10-22": 10,
+  "2026-10-12": 19,
+  "2026-10-09": 36
+ },
+ "biggestDay": {
+  "date": "2026-10-14",
+  "prompts": 410,
+  "hours": 19.5,
+  "claudeHours": 52.0,
+  "sessions": 96
+ },
+ "longestSession": {
+  "project": "checkout-api",
+  "minutes": 640,
+  "date": "2026-10-14",
+  "prompts": 120,
+  "tool": "Claude Code"
+ },
+ "receipts": {
+  "absolutelyRight": 300,
+  "greatQuestion": 20,
+  "please": 450,
+  "thanks": 120,
+  "sorry": 30,
+  "swears": 50,
+  "pushback": 210,
+  "interrupts": 250,
+  "allCaps": 40,
+  "questions": 2100,
+  "wow": 160
+ },
+ "firstPrompt": {
+  "date": "2026-03-02",
+  "text": "set up a fresh repo for the checkout api with tests and CI",
+  "project": "checkout-api",
+  "tool": "Claude Code"
+ },
+ "entrypoints": {
+  "cli": 3000,
+  "claude-desktop": 1800,
+  "sdk-ts": 20
+ },
+ "personality": {
+  "key": "shipper",
+  "name": "The Shipper",
+  "tagline": "If it is not committed, it did not happen.",
+  "desc": "Your sessions end in commits. You treat your agents as teammates who have to get things out the door.",
+  "colors": [
+   "#FF3D71",
+   "#FFC93C"
+  ],
+  "runnerUp": "The Delegator",
+  "code": "BDOQ",
+  "legend": [
+   {
+    "letter": "B",
+    "word": "Builder",
+    "line": "You write more than you read."
+   },
+   {
+    "letter": "D",
+    "word": "Delegator",
+    "line": "You hand work to subagents."
+   },
+   {
+    "letter": "O",
+    "word": "Owl",
+    "line": "You peak late."
+   },
+   {
+    "letter": "Q",
+    "word": "Quick",
+    "line": "Short, sharp sessions."
+   }
+  ],
+  "traits": [
+   {
+    "label": "Builder",
+    "value": 0.64
+   },
+   {
+    "label": "Night owl",
+    "value": 0.22
+   },
+   {
+    "label": "Delegator",
+    "value": 0.71
+   },
+   {
+    "label": "Marathoner",
+    "value": 0.35
+   }
+  ]
+ }
+}
