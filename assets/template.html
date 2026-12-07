@@ -588,7 +588,7 @@ add({ id: 'summary', theme: 'ink', bars: 0, energy: 1, wipe: 'w-zoom', html: () 
     <div class="swatches int-only" id="swatches"></div>
     <div class="actions int-only"><button id="saveBtn">Save image</button><button class="ghost" id="shareBtn">Share</button><button class="ghost" id="replayBtn">Replay</button></div>
     <div class="presented a" style="${d(2)}">Claude Code &#183; Codex &#183; Antigravity</div>
-    ${D.credit === null ? '' : `<div class="presented a" style="${d(3)};opacity:.75">made with claude-wrapped &#183; ${esc(D.credit || 'github.com/siudajakub')}</div>`}
+    ${D.credit === null ? '' : `<div class="presented a" style="${d(3)};opacity:.75">made with claude-wrapped &#183; ${esc(D.credit || 'siuda.dev/wrapped')}</div>`}
   </div>`,
   enter(el) { if (!RENDER) Card.mount(el); } });
 

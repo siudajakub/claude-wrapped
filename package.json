@@ -10,7 +10,7 @@
   },
   "contributors": [
     "Nate Herk (https://github.com/nateherkai)",
-    "Jakub Siuda (https://github.com/siudajakub)"
+    "Jakub Siuda (https://www.siuda.dev)"
   ],
   "type": "module",
   "scripts": {
@@ -19,5 +19,6 @@
   },
   "devDependencies": {
     "playwright-core": "^1.65.2"
-  }
+  },
+  "homepage": "https://siuda.dev/wrapped"
 }

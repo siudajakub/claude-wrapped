@@ -471,7 +471,7 @@ const data = {
   chat: null,
   sources: bySrc, monthly,
   streak: { days: longest, end: longestEnd, current: currentStreak, ongoing: streakOngoing },
-  firstActive, daysSinceStart, stack, featured, bigDay, credit: CFG.credit === false ? null : (CFG.credit || 'github.com/siudajakub'), story: CFG.story || undefined,
+  firstActive, daysSinceStart, stack, featured, bigDay, credit: CFG.credit === false ? null : (CFG.credit || 'siuda.dev/wrapped'), story: CFG.story || undefined,
   receiptsList: receipts,
   value: { usd: Math.round(usd), usdClaude: Math.round(usdClaude), perActiveDay: Math.round(usd / tokenDays * 100) / 100, perClaudeDay: Math.round(perDayClaude * 100) / 100, topPct, topRaw: Math.round(topRaw * 1e5) / 1e5,
     benchmark: 'Anthropic: about $13 per developer per active day, under $30 for 90% of users' },

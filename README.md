@@ -6,6 +6,8 @@ Claude Wrapped reads the session history that **Claude Code**, **Codex** and **A
 
 Everything runs on your own computers. Prompts never leave them.
 
+**[Try the demo in your browser](https://siuda.dev/wrapped)**, with synthetic data and sound.
+
 <p align="center"><img src="docs/screens/hero.jpg" alt="Six slides from the demo story: cover, prompt of the year, agent-hours, agent stack, top percentile and the share card" width="100%"></p>
 
 <details>
@@ -106,7 +108,7 @@ Claude Code deletes sessions older than 30 days by default. To keep a full year,
 | `remotes` | SSH hosts: `{ "host": "my-devbox", "dir": "<scratch dir on that host>", "workers": 2 }`. Optional `node` (path to Node) and `roots` (replaces the default folders on that host). |
 | `projectAliases` | Rename or merge projects: `{ "old-folder-name": "shown-name" }`. Two folders mapped to the same name become one project. |
 | `featured` | The prompts shown on the "prompt of the year" slides: `{ "funny": {...}, "flex": {...} }`, each `{ "text", "date", "tool", "why" }`. |
-| `credit` | Text of the closing credit line, or `false` to hide it. |
+| `credit` | Text of the closing credit line (default `siuda.dev/wrapped`), or `false` to hide it. |
 | `autoRepeat` | A session whose opening prompt also opens at least this many other sessions counts as a pipeline (default `10`). |
 
 Command-line flags for `wrapped.mjs`: `--config <file>`, `--year`, `--name`, `--out`, `--local-only` (skip SSH hosts), `--no-open`.
@@ -181,7 +183,7 @@ node scripts/video.mjs --audio song.mp3 --bpm 120 --offset 0.4 --outro 6
 ## Credits
 
 - Original [Claude Wrapped](https://github.com/nateherkai/claude-wrapped) by Nate Herk: the story format, design and personality types.
-- Multi-source scanning (Codex, Antigravity, archives, SSH hosts) and the video export by Jakub Siuda: https://github.com/siudajakub
+- Multi-source scanning (Codex, Antigravity, archives, SSH hosts) and the video export by [Jakub Siuda](https://siuda.dev/wrapped).
 
 An unofficial fan project. It isn't affiliated with Anthropic, OpenAI, Google or Spotify.
 
